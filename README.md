@@ -1,4 +1,4 @@
-# IPL Match Analyzer - Version 3 (dataclasses + NumPy + extras)
+# IPL Match Analyzer 
 
 Results are immutable dataclasses (`TeamRecord`, `TossResult`, `VenueResult`, `H2HResult`) with computed percentages; `Counter` and NumPy do the counting; the menu is a tuple of `(key, label, handler)` entries. Extras: toss analysis split by *bat* / *field* decision, the file can be passed with `--data`, and the report is generated from one list of `(section, item, value)` tuples so the .txt and .csv always match.
 
